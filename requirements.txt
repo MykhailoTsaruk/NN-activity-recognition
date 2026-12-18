@@ -1,0 +1,12 @@
+# pip install -r requirements.txt
+#
+# torch / torchvision are installed separately, from the PyTorch index.
+# pip install --force-reinstall torch torchvision --index-url https://download.pytorch.org/whl/cu126
+
+numpy
+opencv-python
+scikit-learn
+matplotlib
+tqdm
+
+-e .
